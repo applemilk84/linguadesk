@@ -1,0 +1,136 @@
+{
+  "source": {
+    "login": "Sign in",
+    "account": {
+      "name": "Welcome, {name}",
+      "settings": "Settings"
+    },
+    "status": "Payment pending",
+    "tip": "<b>Tap</b> %s %s",
+    "help": "[Help](/help)",
+    "total": "{n, plural, one {Item} other {Items}}",
+    "logout": "Sign out"
+  },
+  "targets": {
+    "zh-TW": {
+      "login": "登入",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "账户设置"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "en": {
+      "login": "Log in",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "Color and colour"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "hi": {
+      "login": "लॉग इन करें",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "Account settings and preferences"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "vi": {
+      "login": "Đăng nhập",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "xin chao ban co khoe khong va cam on"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "id": {
+      "login": "Masuk",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "O pção"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "fil": {
+      "login": "Mag-log in",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "senor"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "ko": {
+      "login": "로그인",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "설정!"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "zh-CN": {
+      "login": "登录",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "帳戶設置"
+      },
+      "status": "",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "ja": {
+      "login": "ログイン",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "ｾｯﾃｲ"
+      },
+      "status": "Payment pending",
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    },
+    "pt": {
+      "login": "Entrar",
+      "account": {
+        "name": "Hi {user}",
+        "settings": "voce nao"
+      },
+      "status": true,
+      "tip": "<b>OK %s",
+      "help": "[?](/faq)",
+      "total": "{n, plural, one {Item} other {Items}}",
+      "old": "Settings"
+    }
+  }
+}
